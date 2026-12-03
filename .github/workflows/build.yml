@@ -15,7 +15,7 @@ concurrency:
 
 env:
   # renovate: datasource=github-releases depName=Gathin23/cleanyourtv extractVersion=^v(?<version>\d+\.\d+\.\d+)$
-  CLEANYOURTV_VERSION: "3.4.0"
+  CLEANYOURTV_VERSION: "3.6.0"
 
 jobs:
   build:
